@@ -1,4 +1,4 @@
-import { intl } from "./utils";
+import { priceConverter } from "./utils";
 
 export default function Cart({ cart, checkout }) {
   const total = cart.reduce(
@@ -18,7 +18,7 @@ export default function Cart({ cart, checkout }) {
           </li>
         ))}
       </ul>
-      <p>Total: {intl.format(total)}</p>
+      <p>Total: {priceConverter(total)}</p>
       <button onClick={checkout}>Checkout</button>
     </div>
   );

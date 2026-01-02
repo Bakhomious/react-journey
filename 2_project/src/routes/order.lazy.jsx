@@ -1,7 +1,7 @@
 import { useContext, useEffect, useState } from "react";
 import Cart from "../Cart";
 import Pizza from "../Pizza";
-import { intl } from "../utils";
+import { priceConverter } from "../utils";
 import { CartContext } from "../contexts";
 import { createLazyFileRoute } from "@tanstack/react-router";
 
@@ -35,7 +35,7 @@ function Order() {
 
   if (!loading) {
     selectedPizza = pizzaTypes.find((pizza) => pizzaType === pizza.id);
-    price = intl.format(selectedPizza.sizes[pizzaSize]);
+    price = priceConverter(selectedPizza.sizes[pizzaSize]);
   }
 
   async function fetchPizzaTypes() {
