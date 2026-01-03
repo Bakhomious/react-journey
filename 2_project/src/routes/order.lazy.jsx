@@ -1,9 +1,10 @@
-import { useContext, useEffect, useState } from "react";
-import Cart from "../Cart";
-import Pizza from "../Pizza";
-import { priceConverter } from "../utils";
-import { CartContext } from "../contexts";
 import { createLazyFileRoute } from "@tanstack/react-router";
+import { useContext, useEffect, useState } from "react";
+
+import Cart from "../components/Cart";
+import Pizza from "../components/Pizza";
+import { CartContext } from "../contexts";
+import { priceConverter } from "../utils";
 
 export const Route = createLazyFileRoute("/order")({
   component: Order,

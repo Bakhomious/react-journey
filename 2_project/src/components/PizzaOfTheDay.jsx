@@ -1,5 +1,5 @@
-import { usePizzaOfTheDay } from "./usePizzaOfTheDay";
-import { priceConverter } from "./utils";
+import { usePizzaOfTheDay } from "../hooks/usePizzaOfTheDay";
+import { priceConverter } from "../utils";
 
 const PizzaOfTheDay = () => {
   const pizzaOfTheDay = usePizzaOfTheDay();

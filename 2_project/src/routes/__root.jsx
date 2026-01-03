@@ -1,10 +1,11 @@
-import { createRootRoute, Outlet } from "@tanstack/react-router";
-import { CartContext } from "../contexts";
-import Header from "../Header";
-import PizzaOfTheDay from "../PizzaOfTheDay";
-import { useState } from "react";
-import { TanStackRouterDevtools } from "@tanstack/router-devtools";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
+import { createRootRoute, Outlet } from "@tanstack/react-router";
+import { TanStackRouterDevtools } from "@tanstack/router-devtools";
+import { useState } from "react";
+
+import Header from "../components/Header";
+import PizzaOfTheDay from "../components/PizzaOfTheDay";
+import { CartContext } from "../contexts";
 
 export const Route = createRootRoute({
   component: () => {

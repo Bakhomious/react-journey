@@ -1,6 +1,7 @@
-import { useContext } from "react";
-import { CartContext } from "./contexts";
 import { Link } from "@tanstack/react-router";
+import { useContext } from "react";
+
+import { CartContext } from "../contexts";
 
 export default function Header() {
   const [cart] = useContext(CartContext);

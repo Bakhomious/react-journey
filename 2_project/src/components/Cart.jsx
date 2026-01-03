@@ -1,4 +1,4 @@
-import { priceConverter } from "./utils";
+import { priceConverter } from "../utils";
 
 export default function Cart({ cart, checkout }) {
   const total = cart.reduce(
