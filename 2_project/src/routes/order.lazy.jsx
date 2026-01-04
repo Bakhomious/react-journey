@@ -4,7 +4,7 @@ import { useContext, useEffect, useState } from "react";
 import Cart from "../components/Cart";
 import Pizza from "../components/Pizza";
 import { CartContext } from "../contexts";
-import { priceConverter } from "../utils";
+import { apiUrl, priceConverter } from "../utils";
 
 export const Route = createLazyFileRoute("/order")({
   component: Order,
@@ -20,7 +20,7 @@ function Order() {
   async function checkout() {
     setLoading(true);
 
-    await fetch("/api/order", {
+    await fetch(`${apiUrl}/api/order`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -40,7 +40,7 @@ function Order() {
   }
 
   async function fetchPizzaTypes() {
-    const pizzaRes = await fetch("/api/pizzas");
+    const pizzaRes = await fetch(`${apiUrl}/api/pizzas`);
     const pizzaJson = await pizzaRes.json();
     setPizzaTypes(pizzaJson);
     setLoading(false);
